@@ -131,7 +131,7 @@
     </button>
     <button class="nav-item" id="nav-kuis" onclick="bukaMenuKelasKuis()">
       <span class="nav-ikon">🎮</span>
-      <span>Menu Kuis</span>
+      <span>Latihan</span>
     </button>
     <button class="nav-item" id="nav-ujian" onclick="bukaMenuKelasUjian()">
       <span class="nav-ikon">📝</span>
@@ -500,7 +500,7 @@
       namaSiswa = "Siswa Hebat";
       document.getElementById("app").innerHTML = `
         <div class="top-bar"><button class="bg-kembali" onclick="tampilBeranda()">⬅️ Home</button><div class="star-bar">🎮 Mode Kuis</div></div>
-        <div class="card"><h2 style="color:#0284c7; font-size:1.2rem;">Pilih Kelas (Menu Kuis)</h2><p style="color:#64748b; font-size:0.84rem;">Materi Per Bab & Simulasi Tes TKA</p></div>
+        <div class="card"><h2 style="color:#0284c7; font-size:1.2rem;">Pilih Kelas (Latihan)</h2><p style="color:#64748b; font-size:0.84rem;">Materi Per Bab & Simulasi Tes TKA</p></div>
         <div class="kelas-grid">
           <button class="kelas-btn k1" onclick="pilihKelasKuis(1)"><span>🎈 Kelas 1</span><span class="kelas-sub">Fase A</span></button>
           <button class="kelas-btn k2" onclick="pilihKelasKuis(2)"><span>🚀 Kelas 2</span><span class="kelas-sub">Fase A</span></button>
@@ -572,7 +572,7 @@
       const jmlMtk = Object.values((window.DATA_TKA && window.DATA_TKA.mtk) || {}).reduce((a, b) => a + b.length, 0);
 
       document.getElementById("app").innerHTML = `
-        <div class="top-bar"><button class="bg-kembali" onclick="bukaMenuKelasKuis()">⬅️ Menu Kuis</button><div class="star-bar" style="background:#e2e8f0; color:#0f172a; border-color:#cbd5e1;">🎯 Simulasi Tes TKA</div></div>
+        <div class="top-bar"><button class="bg-kembali" onclick="bukaMenuKelasKuis()">⬅️ Latihan</button><div class="star-bar" style="background:#e2e8f0; color:#0f172a; border-color:#cbd5e1;">🎯 Simulasi Tes TKA</div></div>
         <div class="card card-cbt" style="text-align:center;">
           <h2 style="color:#0f172a; font-size:1.2rem;">Pilih Mata Pelajaran Tes TKA</h2>
           <p style="color:#64748b; font-size:0.84rem;">Waktu pengerjaan 90 menit per sesi • Nilai langsung tampil di akhir</p>
