@@ -191,17 +191,20 @@
     };
 
     (function() {
-      const versiBaru = Date.now();
-      const daftarFile = [
-        "kode_ujian.js", "tka.js",
-        "kelas1.js", "kelas2.js", "kelas3.js", "kelas4.js", "kelas5.js", "kelas6.js",
-        "ujian1.js", "ujian2.js", "ujian3.js", "ujian4.js", "ujian5.js", "ujian6.js"
-      ];
-      daftarFile.forEach(namaFile => {
-        document.write(`<script src="${namaFile}?v=${versiBaru}"><\/script>`);
-      });
-    })();
-  </script>
+   const versiSoal = "2";
+   const daftarFile = [
+     "kode_ujian.js", "tka.js",
+     "kelas1.js", "kelas2.js", "kelas3.js", "kelas4.js", "kelas5.js", "kelas6.js",
+     "ujian1.js", "ujian2.js", "ujian3.js", "ujian4.js", "ujian5.js", "ujian6.js"
+   ];
+   daftarFile.forEach(function(namaFile) {
+     const s = document.createElement("script");
+     s.src = namaFile + "?v=" + versiSoal;
+     s.async = false;
+     document.head.appendChild(s);
+   });
+ })();
+</script>
 
       <script>
     let audioCtx = null;
